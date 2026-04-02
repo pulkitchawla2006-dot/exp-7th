@@ -1,0 +1,14 @@
+# Maven
+todo-backend/target/
+
+# Node
+todo-frontend/node_modules/
+todo-frontend/build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Env
+*.env
